@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Osama Sharaf · Full Stack Developer", description, images: [OG.url] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "technology",
-  other: { "llms-txt": `${SITE_URL}/llms.txt` },
+  other: { "llms-txt": `${SITE_URL}/llms.txt`, "google-adsense-account": "ca-pub-1448577149827254" },
 };
 
 export const viewport: Viewport = {
