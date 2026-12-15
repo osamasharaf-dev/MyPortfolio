@@ -65,7 +65,6 @@ const nextConfig: NextConfig = {
       { source: "/hire", destination: "/contact", permanent: true },
       { source: "/hire-me", destination: "/contact", permanent: true },
       { source: "/contact-me", destination: "/contact", permanent: true },
-      { source: "/cv", destination: "/resume/OsamaSharaf.pdf", permanent: false },
       { source: "/resume", destination: "/resume/OsamaSharaf.pdf", permanent: false },
       { source: "/wa", destination: WHATSAPP, permanent: false },
       { source: "/whatsapp", destination: WHATSAPP, permanent: false },

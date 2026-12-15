@@ -11,9 +11,7 @@ export default function Footer() {
           <Link href="/projects">Projects</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
-          <a href={PROFILE.cv} download>
-            CV
-          </a>
+          <Link href="/cv">CV</Link>
           <a href={PROFILE.github} target="_blank" rel="noopener noreferrer">
             GitHub
           </a>

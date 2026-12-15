@@ -52,6 +52,14 @@
   },
   "resources": [
     {
+      "name": "CV (web page)",
+      "url": "https://osamasharaf.dev/cv"
+    },
+    {
+      "name": "CV (PDF)",
+      "url": "https://osamasharaf.dev/resume/OsamaSharaf.pdf"
+    },
+    {
       "type": "llms",
       "url": "https://osamasharaf.dev/llms.txt"
     },

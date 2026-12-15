@@ -18,5 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
     images: p.images.slice(0, 6).map((i) => `${SITE_URL}${i.src}`),
   }));
-  return [...pages, ...projects];
+  const cv = { url: `${SITE_URL}/cv`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 };
+  return [...pages, cv, ...projects];
 }

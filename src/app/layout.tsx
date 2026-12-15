@@ -25,7 +25,7 @@ const hello = localFont({ src: "../fonts/great-vibes.woff2", variable: "--f-hell
 const sign = localFont({ src: "../fonts/signature.woff2", variable: "--f-sign", weight: "400", display: "swap", preload: false, fallback: ["cursive"] });
 
 const description =
-  "Full Stack Developer, Full-Stack Engineer, Web Developer and Frontend Developer based in Riyadh, Saudi Arabia (open to relocate). Fast, polished websites, online stores and web apps with React, Next.js, Laravel, TypeScript and Node.js. 15+ happy clients, 15+ projects delivered.";
+  "Full Stack Developer, Full-Stack Engineer, Web Developer and Frontend Developer based in Riyadh, Saudi Arabia (open to relocate). Fast, polished websites, online stores and web apps with React, Next.js, Laravel, TypeScript and Node.js. 15+ happy clients, 10+ projects delivered.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

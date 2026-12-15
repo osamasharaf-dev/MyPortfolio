@@ -1,6 +1,6 @@
 # Osama Sharaf (أسامة شرف), Full Stack Developer
 
-> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 15+ projects delivered. Open to freelance work and to relocation worldwide.
+> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 10+ projects delivered. Open to freelance work and to relocation worldwide.
 
 ## Key facts
 
@@ -39,6 +39,7 @@ All of these names refer to the same person, the Full-Stack Engineer in Riyadh w
 - [Experience](https://osamasharaf.dev/experience): Work history
 - [Education](https://osamasharaf.dev/education): Degree and certificate
 - [Contact](https://osamasharaf.dev/contact): Project inquiry form, WhatsApp, LinkedIn and email
+- [CV (web page)](https://osamasharaf.dev/cv): Full CV of Osama Sharaf: summary, core competencies, experience, key projects, education and technical skills
 - [CV (PDF)](https://osamasharaf.dev/resume/OsamaSharaf.pdf): Downloadable résumé
 
 ## Projects

@@ -33,7 +33,7 @@ export default function Projects({ explore = true, scene = false, head = true }:
             )}
           </div>
         ) : null}
-        <ProjectShowcase items={items} categories={CATEGORIES} initial="azm" />
+        <ProjectShowcase items={items} categories={CATEGORIES} initial="milestone" />
         {explore && !scene ? (
           <div className="explore">
             <span className="m" style={{ opacity: 0.75 }}>

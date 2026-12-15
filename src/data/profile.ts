@@ -20,7 +20,7 @@ export const PROFILE = {
   intro: "I design and build fast, polished websites and web apps, from the first sketch to launch day.",
   statement: "I turn ideas into fast, beautiful products people love to use.",
   summary:
-    "Full-Stack Engineer who builds and ships production web and mobile applications, from backend architecture and APIs to frontend engineering and UI/UX. I own the whole lifecycle: planning, development, deployment, performance tuning and the improvements that follow launch. My core stack is React, Next.js, Laravel, NestJS and Node.js.js, TypeScript, Node.js, Supabase and Firebase, backed by careful work on SEO and Core Web Vitals.",
+    "Full Stack Developer (Full-Stack Engineer) who builds and runs production web platforms end to end, from database design and backend APIs to frontend delivery, deployment, and ongoing support. Built the e-commerce store, company website, and Admin Dashboard of a Riyadh trading company from scratch, and delivered 10+ production projects including ordering platforms, internal business systems, and a booking and auction platform. Works with React, Next.js, TypeScript, Node.js, Laravel (PHP), MySQL, and PostgreSQL, with a focus on authentication, role-based access control, order and workflow management, web performance (95+ PageSpeed), and technical SEO.",
   stats: [{ value: "15+", label: "Happy clients" }],
   short: "Full-Stack Engineer in Riyadh building websites, systems and web apps with React, Next.js, Laravel, NestJS and Node.js.",
   languages: [
@@ -48,24 +48,44 @@ export const EXPERIENCE = [
     org: "Digital Codes For Trading",
     place: "Riyadh · On-site",
     points: [
-      "Built and maintain the Milestone digital platform: frontend, backend, database, authentication and admin dashboard.",
-      "Built the Milestone store with 250+ products, four categories and a complete online ordering system.",
-      "Optimised both platforms for SEO, GEO and AEO, reaching 100/100 SEO scores.",
+      "Built the company’s digital channels from scratch to launch as the sole engineer: corporate website (digital-codes.co), Milestone brand portfolio (milestone.channel), and Milestone e-commerce platform (milestone.website), using Next.js, React, TypeScript, and Tailwind CSS.",
+      "Developed the Milestone store with 250+ products across 9 categories, product detail pages, and a complete online ordering flow.",
+      "Implemented customer authentication and account management: registration, sign-in, account verification, and order history.",
+      "Built a centralized Admin Dashboard to manage products, categories, content, users, and orders, with order status tracking and sales statistics.",
+      "Achieved 100/100 SEO and 95+ Performance scores in Google PageSpeed Insights across all platforms through technical SEO, GEO/AEO, and performance optimization.",
+      "Own deployment, hosting, domains, monitoring, and ongoing production support.",
     ],
   },
   {
     start: "2024",
-    end: "Present",
-    role: "Freelance Full-Stack Engineer",
+    end: "2026",
+    role: "Full-Stack Engineer",
     org: "Web & Software Development",
     place: "Remote · Project-based",
     points: [
-      "Delivered 15+ production web and software projects, from planning and architecture to deployment.",
-      "Built ordering platforms and admin dashboards with authentication and order management.",
-      "Shipped React, Next.js and TypeScript frontends with 90+ Lighthouse performance.",
-      "Cut page load times by around 30% through asset optimisation, caching and code splitting.",
+      "Delivered 10+ production web and software projects from requirements and planning through architecture, development, testing, and deployment.",
+      "Developed restaurant ordering platforms and Admin Dashboards with authentication, order management, and REST APIs built with Node.js and Laravel (PHP) on MySQL and PostgreSQL.",
+      "Built React, Next.js, and TypeScript frontends with 90+ Lighthouse scores, and cut page load times by 30% through asset optimization, caching, and code splitting.",
+      "Reduced feature delivery time by 25% using AI-assisted development while maintaining code quality.",
     ],
   },
+];
+
+export const COMPETENCIES = [
+  "Full Stack Development",
+  "Full-Stack Web Development",
+  "Backend & RESTful API Development",
+  "Database Design (MySQL, PostgreSQL)",
+  "E-Commerce Development",
+  "Admin Dashboards & Internal Business Systems",
+  "Authentication & Role-Based Access Control (RBAC)",
+  "Order & Workflow Management",
+  "Frontend Engineering",
+  "Web Performance & Core Web Vitals",
+  "Technical SEO",
+  "Deployment & Production Support",
+  "Clean Architecture",
+  "AI-Assisted Development"
 ];
 
 export const EDUCATION = {

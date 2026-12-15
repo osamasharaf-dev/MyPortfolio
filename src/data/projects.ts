@@ -983,6 +983,6 @@ export const PROJECTS: Project[] = [
   }
 ];
 
-export const FAN_ORDER = ["ghurza", "gd-studio", "milestone", "oze", "azm", "madar", "risale", "noue", "milestone-showroom", "digital-codes", "reem-sharaf"];
+export const FAN_ORDER = ["milestone", "madar", "risale", "azm", "oze", "ghurza", "gd-studio", "noue", "milestone-showroom", "digital-codes", "reem-sharaf"];
 
 export const getProject = (slug: string) => PROJECTS.find((p) => p.slug === slug);
