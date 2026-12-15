@@ -816,19 +816,13 @@ export const PROJECTS: Project[] = [
     "features": [
       "Employee records and profiles in one place",
       "A leave balance tracked for every employee",
-      "A dashboard for each department manager",
-      "A general manager dashboard across all departments",
-      "React front end with a Laravel back end",
-      "Runs on an internal local server"
+      "Employee requests submitted, reviewed and tracked by status",
+      "Approval workflows with role-based access control",
+      "A dashboard for each department manager and one for the general manager",
+      "Laravel back end with a React front end, on a local server"
     ],
     "metrics": [],
-    "stack": [
-      "React",
-      "Laravel",
-      "PHP",
-      "JavaScript",
-      "REST API"
-    ],
+    "stack": ["Laravel", "PHP", "React", "MySQL", "REST API"],
     "cover": "/images/projects/madar/cover.webp",
     "images": [
       {
@@ -878,6 +872,8 @@ export const PROJECTS: Project[] = [
     "stack": [
       "Next.js",
       "React",
+      "Laravel",
+      "PHP",
       "TypeScript",
       "PostgreSQL",
       "REST API",

@@ -129,13 +129,13 @@
       "name": "Madar Holding HR System",
       "url": "https://osamasharaf.dev/project/madar",
       "category": "Web Apps",
-      "summary": "An internal HR system for Madar Holding (a demo company name) with employee records, leave balances and dashboards for department managers and the general manager, built with React and Laravel on a local server."
+      "summary": "An internal HR system for Madar Holding (a demo company name) with employee records, leave balances, employee requests with approval workflows and dashboards for department managers and the general manager, built with React and Laravel on a local server."
     },
     {
       "name": "Risale Real Estate Platform",
       "url": "https://osamasharaf.dev/project/risale",
       "category": "Web Apps",
-      "summary": "Risale (ريسيل), a Saudi real estate platform for sale, rent, daily stays, development projects and live auctions, with seven user roles, built with Next.js and PostgreSQL."
+      "summary": "Risale (ريسيل), a Saudi real estate platform for sale, rent, daily stays, development projects and live auctions, with seven user roles, built with Next.js, Laravel and PostgreSQL."
     },
     {
       "name": "Reem Sharaf Portfolio",
