@@ -85,10 +85,10 @@ export const faqLd = (faq: { q: string; a: string }[]) => ({
 });
 
 export const FAQ = [
-  { q: "Who is Osama Sharaf?", a: "Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, PHP, TypeScript, Node.js, Supabase and Firebase." },
+  { q: "Who is Osama Sharaf?", a: "Osama Sharaf is a Full Stack Developer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, PHP, TypeScript, Node.js, Supabase and Firebase." },
   { q: "Is Osama Sharaf available for freelance projects?", a: "Yes. Osama has worked with clients on a project basis since 2024 and takes on new websites, stores and web apps. The quickest way to reach him is WhatsApp on +966 50 811 7086 or the contact form at osamasharaf.dev/contact." },
   { q: "What kind of projects does Osama build?", a: "E-commerce platforms with admin dashboards, corporate websites, scroll-driven brand experiences and portfolios, all fully responsive, fast (95+ PageSpeed) and optimised for SEO, GEO and AEO." },
   { q: "Where is Osama Sharaf based, and does he relocate?", a: "He is based in Riyadh, Saudi Arabia, works with clients remotely and is open to relocation worldwide." },
-  { q: "من هو أسامة شرف؟", a: "أسامة شرف (Osama Sharaf) مطوّر مواقع Full Stack ومهندس برمجيات مقيم في الرياض، المملكة العربية السعودية. يبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب باستخدام React وNext.js وLaravel وPHP وTypeScript وNode.js، وموقعه الرسمي osamasharaf.dev." },
+  { q: "من هو أسامة شرف؟", a: "أسامة شرف (Osama Sharaf) مطوّر Full Stack ومهندس برمجيات مقيم في الرياض، المملكة العربية السعودية. يبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب باستخدام React وNext.js وLaravel وPHP وTypeScript وNode.js، وموقعه الرسمي osamasharaf.dev." },
   { q: "Which languages does Osama speak?", a: "Arabic (native) and English (professional working proficiency)." },
 ];

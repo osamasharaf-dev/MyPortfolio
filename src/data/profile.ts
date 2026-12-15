@@ -5,8 +5,8 @@ export const PROFILE = {
   first: "Osama",
   legalName: "Osama Abdulhalim Sharaf",
   arabicName: "أسامة شرف",
-  role: "Full-Stack Engineer",
-  titles: ["Full Stack Developer", "Web Developer", "Frontend Developer"],
+  role: "Full Stack Developer",
+  titles: ["Full Stack Developer", "Software Engineer"],
   location: "Riyadh, Saudi Arabia",
   relocation: "Open to relocation worldwide",
   email: "osamaabdulhalimsharaf@gmail.com",
@@ -20,9 +20,9 @@ export const PROFILE = {
   intro: "I design and build fast, polished websites and web apps, from the first sketch to launch day.",
   statement: "I turn ideas into fast, beautiful products people love to use.",
   summary:
-    "Full Stack Developer (Full-Stack Engineer) who builds and runs production web platforms end to end, from database design and backend APIs to frontend delivery, deployment, and ongoing support. Built the e-commerce store, company website, and Admin Dashboard of a Riyadh trading company from scratch, and delivered 10+ production projects including ordering platforms, internal business systems, and a booking and auction platform. Works with React, Next.js, TypeScript, Node.js, Laravel (PHP), MySQL, and PostgreSQL, with a focus on authentication, role-based access control, order and workflow management, web performance (95+ PageSpeed), and technical SEO.",
+    "Full Stack Developer and Software Engineer who builds and runs production web platforms end to end, from database design and backend APIs to frontend delivery, deployment, and ongoing support. Built the e-commerce store, company website, and Admin Dashboard of a Riyadh trading company from scratch, and delivered 10+ production projects including ordering platforms, internal business systems, and a booking and auction platform. Works with React, Next.js, TypeScript, Node.js, Laravel (PHP), MySQL, and PostgreSQL, with a focus on authentication, role-based access control, order and workflow management, web performance (95+ PageSpeed), and technical SEO.",
   stats: [{ value: "15+", label: "Happy clients" }],
-  short: "Full-Stack Engineer in Riyadh building websites, systems and web apps with React, Next.js, Laravel, NestJS and Node.js.",
+  short: "Full Stack Developer in Riyadh building websites, systems and web apps with React, Next.js, Laravel, NestJS and Node.js.",
   languages: [
     { name: "Arabic", level: "Native" },
     { name: "English", level: "Professional working" },
@@ -44,7 +44,7 @@ export const EXPERIENCE = [
   {
     start: "Jun 2026",
     end: "Present",
-    role: "Full-Stack Engineer",
+    role: "Full Stack Developer",
     org: "Digital Codes For Trading",
     place: "Riyadh · On-site",
     points: [
@@ -59,7 +59,7 @@ export const EXPERIENCE = [
   {
     start: "2024",
     end: "2026",
-    role: "Full-Stack Engineer",
+    role: "Full Stack Developer",
     org: "Web & Software Development",
     place: "Remote · Project-based",
     points: [

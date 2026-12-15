@@ -9,7 +9,7 @@ import { crumbsLd, pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "/cv",
   "CV",
-  "The CV of Osama Sharaf (أسامة شرف), Full Stack Developer and Full-Stack Engineer in Riyadh: summary, core competencies, experience, key projects, education and technical skills, with a PDF to download.",
+  "The CV of Osama Sharaf (أسامة شرف), Full Stack Developer and Software Engineer in Riyadh: summary, core competencies, experience, key projects, education and technical skills, with a PDF to download.",
 );
 
 const KEY_PROJECTS = [

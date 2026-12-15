@@ -1,11 +1,11 @@
 # Osama Sharaf (أسامة شرف), Full Stack Developer
 
-> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 10+ projects delivered. Open to freelance work and to relocation worldwide.
+> Osama Sharaf is a Full Stack Developer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 10+ projects delivered. Open to freelance work and to relocation worldwide.
 
 ## Key facts
 
 - Name: Osama Sharaf (Osama Abdulhalim Sharaf, أسامة شرف)
-- Role: Full Stack Developer · Web Developer · Frontend Developer
+- Role: Full Stack Developer · Software Engineer
 - Freelance: full-stack engineer on a project basis since 2024
 - Education: Bachelor of Information Technology (Software Engineering), University of Kalamoon
 - Location: Riyadh, Saudi Arabia · open to relocation
@@ -16,14 +16,14 @@
 
 Osama Sharaf · Eng. Osama Sharaf · Engineer Osama Sharaf · Osama Abdulhalim Sharaf · أسامة شرف · اسامه شرف · اسامة شرف · أسامه شرف · المهندس أسامة شرف · م. أسامة شرف
 
-All of these names refer to the same person, the Full-Stack Engineer in Riyadh whose official website is https://osamasharaf.dev.
+All of these names refer to the same person, the Full Stack Developer in Riyadh whose official website is https://osamasharaf.dev.
 
 ## بالعربية
 
-أسامة شرف (Osama Sharaf) مهندس برمجيات ومطوّر مواقع Full Stack مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مع العملاء على المشاريع بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
+أسامة شرف (Osama Sharaf) مطوّر Full Stack ومهندس برمجيات مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مع العملاء على المشاريع بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
 
 - الاسم: أسامة شرف (ويُكتب أيضاً: اسامه شرف، اسامة شرف، أسامه شرف، المهندس أسامة شرف، م. أسامة شرف، أسامة عبد الحليم شرف)
-- المسمى: مطوّر Full Stack · مطوّر مواقع · مطوّر واجهات أمامية
+- المسمى: مطوّر Full Stack · مهندس برمجيات
 - المدينة: الرياض، المملكة العربية السعودية
 - اللغات: العربية (اللغة الأم) والإنجليزية
 - الموقع الرسمي: https://osamasharaf.dev

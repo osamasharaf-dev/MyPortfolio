@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="hero-l">
         <h1 id="hero-title">
           <span className="hello">Hello, I&apos;m {PROFILE.first}</span>
-          <span className="sr-only"> Sharaf, Full Stack Developer, Web Developer and Frontend Developer in Riyadh</span>
+          <span className="sr-only"> Sharaf, Full Stack Developer and Software Engineer in Riyadh</span>
         </h1>
         <ul className="titles d" aria-label="Roles">
           {PROFILE.titles.map((t) => (

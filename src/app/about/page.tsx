@@ -6,14 +6,14 @@ import JsonLd from "@/components/JsonLd";
 import { FAQ, crumbsLd, faqLd, pageMeta } from "@/lib/seo";
 import { COMPETENCIES } from "@/data/profile";
 
-export const metadata = pageMeta("/about", "About", "Who Osama Sharaf is: a Full-Stack Engineer in Riyadh who builds and ships production web and mobile applications, from APIs to pixel-perfect interfaces.");
+export const metadata = pageMeta("/about", "About", "Who Osama Sharaf is: a Full Stack Developer in Riyadh who builds and ships production web and mobile applications, from APIs to pixel-perfect interfaces.");
 
 export default function Page() {
   return (
     <>
       <JsonLd data={crumbsLd([{ name: "About", path: "/about" }])} />
       <JsonLd data={faqLd(FAQ)} />
-      <PageHero crumb="About" title="About me" lead="Full-Stack Engineer in Riyadh. I plan, design, build and ship websites, stores and web apps, and I keep improving them after launch." />
+      <PageHero crumb="About" title="About me" lead="Full Stack Developer in Riyadh. I plan, design, build and ship websites, stores and web apps, and I keep improving them after launch." />
       <About standalone />
       <section className="sec sec-light core" aria-labelledby="core-title" style={{ paddingTop: 0 }}>
         <div className="wrap">

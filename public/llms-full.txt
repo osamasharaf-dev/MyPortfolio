@@ -1,11 +1,11 @@
 # Osama Sharaf (أسامة شرف), Full Stack Developer
 
-> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 10+ projects delivered. Open to freelance work and to relocation worldwide.
+> Osama Sharaf is a Full Stack Developer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 10+ projects delivered. Open to freelance work and to relocation worldwide.
 
 ## Key facts
 
 - Name: Osama Sharaf (Osama Abdulhalim Sharaf, أسامة شرف)
-- Role: Full Stack Developer · Web Developer · Frontend Developer
+- Role: Full Stack Developer · Software Engineer
 - Freelance: full-stack engineer on a project basis since 2024
 - Education: Bachelor of Information Technology (Software Engineering), University of Kalamoon
 - Location: Riyadh, Saudi Arabia · open to relocation
@@ -41,7 +41,7 @@
 
 ## Professional summary
 
-Full Stack Developer (Full-Stack Engineer) who builds and runs production web platforms end to end, from database design and backend APIs to frontend delivery, deployment, and ongoing support. Built the e-commerce store, company website, and Admin Dashboard of a Riyadh trading company from scratch, and delivered 10+ production projects including ordering platforms, internal business systems, and a booking and auction platform. Works with React, Next.js, TypeScript, Node.js, Laravel (PHP), MySQL, and PostgreSQL, with a focus on authentication, role-based access control, order and workflow management, web performance (95+ PageSpeed), and technical SEO.
+Full Stack Developer and Software Engineer who builds and runs production web platforms end to end, from database design and backend APIs to frontend delivery, deployment, and ongoing support. Built the e-commerce store, company website, and Admin Dashboard of a Riyadh trading company from scratch, and delivered 10+ production projects including ordering platforms, internal business systems, and a booking and auction platform. Works with React, Next.js, TypeScript, Node.js, Laravel (PHP), MySQL, and PostgreSQL, with a focus on authentication, role-based access control, order and workflow management, web performance (95+ PageSpeed), and technical SEO.
 
 ## Core competencies
 
@@ -49,7 +49,7 @@ Full Stack Development, Full-Stack Web Development, Backend & RESTful API Develo
 
 ## Experience
 
-### Full-Stack Engineer (Riyadh, on-site), June 2026 to present
+### Full Stack Developer (Riyadh, on-site), June 2026 to present
 - Built a Riyadh trading company's digital channels from scratch to launch as the sole engineer: corporate website, the Milestone brand portfolio and the Milestone e-commerce platform, using Next.js, React, TypeScript and Tailwind CSS
 - Developed the Milestone store with 250+ products across 9 categories, product detail pages and a complete online ordering flow
 - Implemented customer authentication and account management: registration, sign-in, account verification and order history
@@ -57,7 +57,7 @@ Full Stack Development, Full-Stack Web Development, Backend & RESTful API Develo
 - Achieved 100/100 SEO and 95+ Performance in Google PageSpeed Insights through technical SEO, GEO/AEO and performance optimization
 - Owns deployment, hosting, domains, monitoring and production support
 
-### Full-Stack Engineer, Web & Software Development (remote, project-based), 2024 to 2026
+### Full Stack Developer, Web & Software Development (remote, project-based), 2024 to 2026
 - Delivered 10+ production web and software projects from requirements and planning through architecture, development, testing and deployment
 - Developed restaurant ordering platforms and Admin Dashboards with authentication, order management and REST APIs built with Node.js and Laravel (PHP) on MySQL and PostgreSQL
 - Built React, Next.js and TypeScript frontends with 90+ Lighthouse scores, and cut page load times by 30% through asset optimization, caching and code splitting
@@ -80,7 +80,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### Milestone Store (E-commerce, 2026)
 - Page: https://osamasharaf.dev/project/milestone
 - Live: https://milestone.website
-- Role: Full-Stack Engineer
+- Role: Full Stack Developer
 - Milestone needed a store that feels premium, loads instantly and is simple for the team to run every day. I built the whole platform end to end: the storefront, the backend and database, customer authentication and a central dashboard that manages products, categories, content, users and orders.
 - 250+ products across four kitchen-appliance categories
 - Detailed product pages with full specification sheets
@@ -95,7 +95,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### Milestone Showroom (Brands, 2026)
 - Page: https://osamasharaf.dev/project/milestone-showroom
 - Live: https://milestonechannels.netlify.app
-- Role: Full-Stack Engineer
+- Role: Full Stack Developer
 - The showroom is the front door to the Milestone store. The whole site is one screen: scrolling, swiping or the arrow keys swap each scene in place. The logo draws itself in, the tagline is written letter by letter, appliances rise into a spotlight over a kitchen backdrop, and the channels scene opens with an explosion of every store and social link.
 - One-screen navigation by scroll, swipe, keyboard and side dots
 - A different transition for every scene: split, circle reveal, slide, explosion and curtain
@@ -109,7 +109,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### Digital Codes For Trading (Companies, 2026)
 - Page: https://osamasharaf.dev/project/digital-codes
 - Live: https://digital-codes.co
-- Role: Full-Stack Engineer
+- Role: Full Stack Developer
 - I designed and developed the company's official website with a custom responsive interface, interactive animations and a clear page structure. The frontend is built on a responsive component architecture with performance optimisation and technical SEO, so the site stays fast and easy to maintain.
 - Five-page company profile with tailored layouts
 - Custom animations and interactive UI
@@ -122,7 +122,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### NOUÉ Chocolate Gifts (Brands, 2026)
 - Page: https://osamasharaf.dev/project/noue
 - Live: https://noue-chocolate.vercel.app
-- Role: Full-Stack Engineer · UI/UX
+- Role: Full Stack Developer · UI/UX
 - Scroll and the box unties itself, the lid lifts and fifteen pieces of chocolate come into view. The ribbon then leads into four occasions (weddings, newborns, graduation and Eid), a box builder where visitors pick a size, flavours and a note, and a corporate gifting page.
 - A single golden ribbon that guides the whole scroll story
 - Box that unties and opens frame by frame
@@ -135,7 +135,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### GHURZA Couture (Companies, 2026)
 - Page: https://osamasharaf.dev/project/ghurza
 - Live: https://ghurza.vercel.app
-- Role: Full-Stack Engineer · UI/UX
+- Role: Full Stack Developer · UI/UX
 - Every section is a magazine page that opens from a different edge over the one before it. A dress vortex pulls visitors into the collection, each dress opens with its fabric, details and story, and the atelier section follows a dress from the first conversation to the final fitting.
 - Magazine-style page turns, each from a different edge
 - 3D dress vortex driven by scroll
@@ -148,7 +148,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### GD Graphic Design (Companies, 2026)
 - Page: https://osamasharaf.dev/project/gd-studio
 - Live: https://gd-graphic-design-company.vercel.app
-- Role: Full-Stack Engineer · UI/UX
+- Role: Full Stack Developer · UI/UX
 - Identity, packaging, print, social media, motion, art direction and websites: each service gets a full scene. The social feed builds tile by tile, the websites scene zooms out of a browser, and the selected work runs as a horizontal gallery.
 - A full scene for each of the studio's services
 - A different transition for every scene
@@ -161,7 +161,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### AZM Studio (Companies, 2026)
 - Page: https://osamasharaf.dev/project/azm
 - Live: https://azm-builds.vercel.app
-- Role: Full-Stack Engineer · UI/UX
+- Role: Full Stack Developer · UI/UX
 - One continuous scene. An opening film plays, the first scroll walks the camera to the front door, then the camera moves through the house frame by frame at the speed of the visitor's scroll. Six services slide sideways, the process is told over a studio film, and the story ends back in the living room with a conversation.
 - Scroll-scrubbed frame sequences drawn on canvas
 - Device-aware assets: full frames on laptops, lighter ones on phones
@@ -174,7 +174,7 @@ Time management, teamwork, project management, clear communication, problem solv
 ### Reem Sharaf Portfolio (Portfolios, 2026)
 - Page: https://osamasharaf.dev/project/reem-sharaf
 - Live: https://reemsharaf.vercel.app
-- Role: Full-Stack Engineer · UI/UX
+- Role: Full Stack Developer · UI/UX
 - Built with plain HTML, CSS and JavaScript, so it is very light and fast. An RS logo draws itself with a loading counter before a curtain opens. Every section has its own design and its own entrance: a door opening, a fall from above, a circular lens, a page flip and more. Every section also has its own indexable page.
 - Intro where the RS logo draws itself, then a curtain opens
 - A different entrance for every section
@@ -188,14 +188,14 @@ Time management, teamwork, project management, clear communication, problem solv
 
 Osama Sharaf · Eng. Osama Sharaf · Engineer Osama Sharaf · Osama Abdulhalim Sharaf · أسامة شرف · اسامه شرف · اسامة شرف · أسامه شرف · المهندس أسامة شرف · م. أسامة شرف
 
-All of these names refer to the same person, the Full-Stack Engineer in Riyadh whose official website is https://osamasharaf.dev.
+All of these names refer to the same person, the Full Stack Developer in Riyadh whose official website is https://osamasharaf.dev.
 
 ## بالعربية
 
-أسامة شرف (Osama Sharaf) مهندس برمجيات ومطوّر مواقع Full Stack مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مع العملاء على المشاريع بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
+أسامة شرف (Osama Sharaf) مطوّر Full Stack ومهندس برمجيات مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مع العملاء على المشاريع بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
 
 - الاسم: أسامة شرف (ويُكتب أيضاً: اسامه شرف، اسامة شرف، أسامه شرف، المهندس أسامة شرف، م. أسامة شرف، أسامة عبد الحليم شرف)
-- المسمى: مطوّر Full Stack · مطوّر مواقع · مطوّر واجهات أمامية
+- المسمى: مطوّر Full Stack · مهندس برمجيات
 - المدينة: الرياض، المملكة العربية السعودية
 - اللغات: العربية (اللغة الأم) والإنجليزية
 - الموقع الرسمي: https://osamasharaf.dev
