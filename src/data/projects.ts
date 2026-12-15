@@ -886,6 +886,66 @@ export const PROJECTS: Project[] = [
         "width": 1440,
         "height": 900,
         "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/02.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/03.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/04.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/05.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/06.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/07.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/risale/08.webp",
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      {
+        "src": "/images/projects/risale/09.webp",
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      {
+        "src": "/images/projects/risale/10.webp",
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      {
+        "src": "/images/projects/risale/11.webp",
+        "width": 390,
+        "height": 844,
+        "mobile": true
       }
     ]
   },
