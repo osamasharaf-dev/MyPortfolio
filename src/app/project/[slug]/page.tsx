@@ -35,7 +35,7 @@ export default async function Page({ params }: Props) {
   const prev = PROJECTS[(idx - 1 + PROJECTS.length) % PROJECTS.length];
   const next = PROJECTS[(idx + 1) % PROJECTS.length];
   const brand = BRANDS[p.slug];
-  const host = p.live.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  const host = p.live ? p.live.replace(/^https?:\/\//, "").replace(/\/$/, "") : "";
 
   return (
     <>
@@ -62,19 +62,27 @@ export default async function Page({ params }: Props) {
               <li>
                 <span>Category</span> {p.cat}
               </li>
-              <li>
-                <a href={p.live} target="_blank" rel="noopener noreferrer">
-                  <span>Live</span> {host} ↗
-                </a>
-              </li>
+              {p.live ? (
+                <li>
+                  <a href={p.live} target="_blank" rel="noopener noreferrer">
+                    <span>Live</span> {host} ↗
+                  </a>
+                </li>
+              ) : (
+                <li>
+                  <span>Access</span> {p.access ?? "Private project"}
+                </li>
+              )}
             </ul>
           </div>
           <ProjectViewer images={p.images} name={p.name} live={p.live} />
           <div className="case-actions">
             <div className="case-btns">
-              <a className="btn btn-lime btn-sm" href={p.live} target="_blank" rel="noopener noreferrer">
-                Visit the live site <Out />
-              </a>
+              {p.live ? (
+                <a className="btn btn-lime btn-sm" href={p.live} target="_blank" rel="noopener noreferrer">
+                  Visit the live site <Out />
+                </a>
+              ) : null}
               <Link className="btn btn-line btn-sm" href="/contact">
                 Start a similar project
               </Link>
@@ -109,14 +117,16 @@ export default async function Page({ params }: Props) {
               </ul>
             </div>
           </div>
-          <div className="metrics" data-rise>
-            {p.metrics.map((m) => (
-              <div className="metric" key={m.label}>
-                <b className="d">{m.value}</b>
-                <span className="m">{m.label}</span>
-              </div>
-            ))}
-          </div>
+          {p.metrics.length ? (
+            <div className="metrics" data-rise>
+              {p.metrics.map((m) => (
+                <div className="metric" key={m.label}>
+                  <b className="d">{m.value}</b>
+                  <span className="m">{m.label}</span>
+                </div>
+              ))}
+            </div>
+          ) : null}
           <p className="stack m" aria-label="Technology">
             <span>Built with</span> {p.stack.join("  /  ")}
           </p>

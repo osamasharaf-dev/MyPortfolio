@@ -20,9 +20,9 @@ export const PROFILE = {
   intro: "I design and build fast, polished websites and web apps, from the first sketch to launch day.",
   statement: "I turn ideas into fast, beautiful products people love to use.",
   summary:
-    "Full-Stack Engineer who builds and ships production web and mobile applications, from backend architecture and APIs to frontend engineering and UI/UX. I own the whole lifecycle: planning, development, deployment, performance tuning and the improvements that follow launch. My core stack is React, Next.js, TypeScript, Node.js, Supabase and Firebase, backed by careful work on SEO and Core Web Vitals.",
+    "Full-Stack Engineer who builds and ships production web and mobile applications, from backend architecture and APIs to frontend engineering and UI/UX. I own the whole lifecycle: planning, development, deployment, performance tuning and the improvements that follow launch. My core stack is React, Next.js, Laravel, NestJS and Node.js.js, TypeScript, Node.js, Supabase and Firebase, backed by careful work on SEO and Core Web Vitals.",
   stats: [{ value: "15+", label: "Happy clients" }],
-  short: "Full-Stack Engineer in Riyadh building fast, production-ready websites, stores and web apps with React, Next.js, TypeScript and Node.js.",
+  short: "Full-Stack Engineer in Riyadh building websites, systems and web apps with React, Next.js, Laravel, NestJS and Node.js.",
   languages: [
     { name: "Arabic", level: "Native" },
     { name: "English", level: "Professional working" },

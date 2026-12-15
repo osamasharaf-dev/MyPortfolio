@@ -25,16 +25,16 @@ const hello = localFont({ src: "../fonts/great-vibes.woff2", variable: "--f-hell
 const sign = localFont({ src: "../fonts/signature.woff2", variable: "--f-sign", weight: "400", display: "swap", preload: false, fallback: ["cursive"] });
 
 const description =
-  "Full Stack Developer, Full-Stack Engineer, Web Developer and Frontend Developer based in Riyadh, Saudi Arabia (open to relocate). Fast, polished websites, online stores and web apps with Next.js, TypeScript, Node.js and Supabase. 15+ happy clients, 15+ projects delivered.";
+  "Full Stack Developer, Full-Stack Engineer, Web Developer and Frontend Developer based in Riyadh, Saudi Arabia (open to relocate). Fast, polished websites, online stores and web apps with React, Next.js, Laravel, TypeScript and Node.js. 15+ happy clients, 15+ projects delivered.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Osama Sharaf · Full Stack Developer", template: "%s · Osama Sharaf" },
+  title: { default: "Osama Sharaf (أسامة شرف) · Full Stack Developer", template: "%s · Osama Sharaf" },
   description,
   applicationName: "Osama Sharaf",
   authors: [{ name: "Osama Sharaf", url: SITE_URL }],
   creator: "Osama Sharaf",
-  keywords: ["Osama Sharaf", "أسامة شرف", "Full Stack Developer", "Web Developer", "Frontend Developer", "Next.js developer Riyadh", "React developer Saudi Arabia", "freelance web developer Riyadh", "e-commerce developer"],
+  keywords: ["Osama Sharaf", "أسامة شرف", "اسامة شرف", "اسامه شرف", "Eng. Osama Sharaf", "Full Stack Developer", "Web Developer", "Frontend Developer", "React developer", "Next.js developer", "Laravel developer", "PHP developer", "Full Stack Developer Riyadh", "web developer Saudi Arabia", "مطور مواقع", "مطور مواقع الرياض", "مبرمج Full Stack", "freelance web developer", "e-commerce developer"],
   alternates: { canonical: "/" },
   openGraph: { type: "profile", url: "/", siteName: "Osama Sharaf", title: "Osama Sharaf · Full Stack Developer", description, images: [OG], locale: "en_US", firstName: "Osama", lastName: "Sharaf" },
   twitter: { card: "summary_large_image", title: "Osama Sharaf · Full Stack Developer", description, images: [OG.url] },

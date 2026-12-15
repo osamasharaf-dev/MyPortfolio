@@ -2,7 +2,7 @@ import Image from "next/image";
 import { PROFILE } from "@/data/profile";
 import { Arrow, Down } from "./Icons";
 
-const BAND = ["Next.js", "TypeScript", "JavaScript", "Node.js", "Supabase", "Firebase", "Vercel", "Claude Code", "Figma", "Framer"];
+const BAND = ["Next.js", "React", "Laravel", "TypeScript", "JavaScript", "Node.js", "PHP", "Supabase", "Firebase", "Vercel", "Claude Code", "Figma", "Framer"];
 
 export default function Hero() {
   const word = "PORTFOLIO".split("");

@@ -5,7 +5,7 @@ import Motion from "@/components/Motion";
 import JsonLd from "@/components/JsonLd";
 import { crumbsLd, pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("/skills", "Technical skills", "Osama Sharaf's tech stack: Next.js, TypeScript, JavaScript, HTML, CSS, Node.js, Supabase, Firebase, Vercel, Hostinger, domains, Claude Code, GitHub, VS Code, Figma and Framer.");
+export const metadata = pageMeta("/skills", "Technical skills", "Osama Sharaf's tech stack: React, Next.js, Laravel, PHP, TypeScript, JavaScript, HTML, CSS, Node.js, Supabase, Firebase, Vercel, Hostinger, domains, Claude Code, GitHub, VS Code, Figma and Framer.");
 
 export default function Page() {
   return (

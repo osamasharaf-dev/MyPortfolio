@@ -92,9 +92,11 @@ export default function ProjectShowcase({ items, categories, initial }: { items:
               <Link className="btn btn-lime btn-sm" href={`/project/${cur.slug}`}>
                 Case study <Arrow />
               </Link>
-              <a className="btn btn-line btn-sm" href={cur.live} target="_blank" rel="noopener noreferrer">
-                Live site <Out />
-              </a>
+              {cur.live ? (
+                <a className="btn btn-line btn-sm" href={cur.live} target="_blank" rel="noopener noreferrer">
+                  Live site <Out />
+                </a>
+              ) : null}
             </div>
             <p className="sc-line">{cur.line}</p>
           </div>
@@ -110,7 +112,7 @@ export default function ProjectShowcase({ items, categories, initial }: { items:
         </div>
         <div className="sc-track" ref={track} onScroll={onScroll} role="list" aria-label="Projects">
           {visible.map((p, i) => (
-            <article key={p.slug} className="sc-card" role="listitem">
+            <article key={p.slug} className={`sc-card${i === idx ? " on" : ""}`} role="listitem" style={{ ["--i" as string]: i }}>
               <Link href={`/project/${p.slug}`} className="sc-img" aria-label={`Open ${p.name}`}>
                 <Image src={p.cover} alt={`${p.name} website`} width={1600} height={1000} sizes="86vw" loading={i === 0 ? "eager" : "lazy"} />
               </Link>
@@ -120,9 +122,11 @@ export default function ProjectShowcase({ items, categories, initial }: { items:
                 <Link className="btn btn-blue btn-sm" href={`/project/${p.slug}`}>
                   Case study <Arrow />
                 </Link>
-                <a className="btn btn-line-c btn-sm" href={p.live} target="_blank" rel="noopener noreferrer">
-                  Live site <Out />
-                </a>
+                {p.live ? (
+                  <a className="btn btn-line-c btn-sm" href={p.live} target="_blank" rel="noopener noreferrer">
+                    Live site <Out />
+                  </a>
+                ) : null}
               </div>
             </article>
           ))}

@@ -10,8 +10,8 @@
     "Osama Abdulhalim Sharaf"
   ],
   "url": "https://osamasharaf.dev",
-  "description": "Portfolio of Osama Sharaf, Full Stack Developer in Riyadh, Saudi Arabia.",
-  "description_ar": "الموقع الرسمي لأسامة شرف، مطوّر مواقع Full Stack في الرياض، المملكة العربية السعودية.",
+  "description": "Official website of Osama Sharaf (أسامة شرف), Full Stack Developer in Riyadh, Saudi Arabia. Websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript and Node.js.",
+  "description_ar": "الموقع الرسمي لأسامة شرف (Osama Sharaf)، مطوّر مواقع Full Stack في الرياض، المملكة العربية السعودية. يبني المواقع والمتاجر الإلكترونية وتطبيقات الويب باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js.",
   "person": {
     "name": "Osama Sharaf",
     "jobTitle": "Full-Stack Engineer",
@@ -30,6 +30,24 @@
       "Eng. Osama Sharaf",
       "المهندس أسامة شرف",
       "Osama Abdulhalim Sharaf"
+    ],
+    "knowsAbout": [
+      "React",
+      "Next.js",
+      "Laravel",
+      "NestJS",
+      "PHP",
+      "TypeScript",
+      "JavaScript",
+      "Node.js",
+      "HTML",
+      "CSS",
+      "Supabase",
+      "Firebase",
+      "Vercel",
+      "Technical SEO",
+      "UI/UX design",
+      "E-commerce development"
     ]
   },
   "resources": [
@@ -106,6 +124,18 @@
       "live": "https://azm-builds.vercel.app",
       "category": "Companies",
       "summary": "A cinematic, scroll-driven website for an architecture and interior design studio: the visitor walks from the street, through the door and into the house."
+    },
+    {
+      "name": "Madar Holding HR System",
+      "url": "https://osamasharaf.dev/project/madar",
+      "category": "Web Apps",
+      "summary": "An internal HR system for Madar Holding (a demo company name) with employee records, leave balances and dashboards for department managers and the general manager, built with React and Laravel on a local server."
+    },
+    {
+      "name": "Risale Real Estate Platform",
+      "url": "https://osamasharaf.dev/project/risale",
+      "category": "Web Apps",
+      "summary": "Risale (ريسيل), a Saudi real estate platform for sale, rent, daily stays, development projects and live auctions, with seven user roles, built with Next.js and PostgreSQL."
     },
     {
       "name": "Reem Sharaf Portfolio",

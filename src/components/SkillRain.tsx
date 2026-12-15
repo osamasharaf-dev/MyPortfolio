@@ -57,7 +57,6 @@ export default function SkillRain({ skills, startOn }: { skills: Skill[]; startO
   const done = useRef(false);
 
   useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const el = box.current;
     if (!el) return;
@@ -117,6 +116,7 @@ export default function SkillRain({ skills, startOn }: { skills: Skill[]; startO
     } else if (reduce) {
       start();
     } else {
+      gsap.registerPlugin(ScrollTrigger);
       const st = ScrollTrigger.create({ trigger: el, start: "top 78%", once: true, onEnter: start });
       cleanup.push(() => st.kill());
     }

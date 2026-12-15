@@ -24,12 +24,16 @@ export default function Cursor() {
       ry += (y - ry) * 0.2;
       d.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       r.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
-      raf = requestAnimationFrame(loop);
+      // stop once the ring has caught up; the next pointer move wakes it again
+      raf = Math.abs(x - rx) + Math.abs(y - ry) > 0.3 ? requestAnimationFrame(loop) : 0;
     };
-    raf = requestAnimationFrame(loop);
+    const wake = () => {
+      if (!raf) raf = requestAnimationFrame(loop);
+    };
     const move = (e: PointerEvent) => {
       x = e.clientX;
       y = e.clientY;
+      wake();
       if (!shown) {
         shown = true;
         rx = x;

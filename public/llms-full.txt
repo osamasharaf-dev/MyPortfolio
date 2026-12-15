@@ -1,12 +1,11 @@
 # Osama Sharaf (أسامة شرف), Full Stack Developer
 
-> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 15+ projects delivered. Open to freelance work and to relocation worldwide.
+> Osama Sharaf is a Full-Stack Engineer based in Riyadh, Saudi Arabia. He builds production websites, online stores and web apps with React, Next.js, Laravel, NestJS, PHP, TypeScript, Node.js, Supabase and Firebase, with a focus on speed (95+ PageSpeed), technical SEO (100/100) and polished, scroll-driven interfaces. 15+ happy clients and 15+ projects delivered. Open to freelance work and to relocation worldwide.
 
 ## Key facts
 
 - Name: Osama Sharaf (Osama Abdulhalim Sharaf, أسامة شرف)
 - Role: Full Stack Developer · Web Developer · Frontend Developer
-- Current position: Full-Stack Engineer at Digital Codes For Trading, Riyadh (since June 2026)
 - Freelance: full-stack engineer on a project basis since 2024
 - Education: Bachelor of Information Technology (Software Engineering), University of Kalamoon
 - Location: Riyadh, Saudi Arabia · open to relocation
@@ -35,6 +34,8 @@
 - [GHURZA Couture](https://osamasharaf.dev/project/ghurza): An Arabic website for a Riyadh couture house, designed as a fashion magazine you browse by scrolling, with an interactive dress gallery. Live: https://ghurza.vercel.app
 - [GD Graphic Design](https://osamasharaf.dev/project/gd-studio): A one-page, scroll-driven website for a graphic design studio in Riyadh. Each service has its own scene, and every scene opens with its own transition. Live: https://gd-graphic-design-company.vercel.app
 - [AZM Studio](https://osamasharaf.dev/project/azm): A cinematic, scroll-driven website for an architecture and interior design studio: the visitor walks from the street, through the door and into the house. Live: https://azm-builds.vercel.app
+- [Madar Holding HR System](https://osamasharaf.dev/project/madar): An internal HR system for Madar Holding (a demo company name) with employee records, leave balances and dashboards for department managers and the general manager, built with React and Laravel on a local server.
+- [Risale Real Estate Platform](https://osamasharaf.dev/project/risale): Risale (ريسيل), a Saudi real estate platform for sale, rent, daily stays, development projects and live auctions, with seven user roles, built with Next.js and PostgreSQL.
 - [Reem Sharaf Portfolio](https://osamasharaf.dev/project/reem-sharaf): A cinematic one-page portfolio for Eng. Reem Sharaf, software engineer, AI researcher and lecturer. Sections swap in place, each with its own transition. Live: https://reemsharaf.vercel.app
 
 ## Professional summary
@@ -43,7 +44,7 @@ Full-Stack Engineer who builds and ships production web and mobile applications,
 
 ## Experience
 
-### Full-Stack Engineer, Digital Codes For Trading (Riyadh, on-site), June 2026 to present
+### Full-Stack Engineer (Riyadh, on-site), 2026 to present
 - Built and maintains the Milestone digital platform: frontend, backend, database, authentication and admin dashboard
 - Built the Milestone store with 250+ products, four categories and a complete online ordering system
 - Developed a five-page company profile with custom animations, scoring 95+ on Google PageSpeed Insights
@@ -60,8 +61,8 @@ Full-Stack Engineer who builds and ships production web and mobile applications,
 - Bachelor of Information Technology (Software Engineering), University of Kalamoon
 
 ## Technical skills
-- Frontend: Next.js, TypeScript, JavaScript, HTML5, CSS3
-- Backend and data: Node.js, Supabase, Firebase
+- Frontend: React, Next.js, TypeScript, JavaScript, HTML5, CSS3
+- Backend and data: Laravel, PHP, NestJS, Node.js, Supabase, Firebase
 - Hosting and domains: Vercel, Hostinger, domain setup and DNS
 - Tools: Claude Code, GitHub, VS Code, Figma, Framer
 
@@ -185,7 +186,7 @@ All of these names refer to the same person, the Full-Stack Engineer in Riyadh w
 
 ## بالعربية
 
-أسامة شرف (Osama Sharaf) مهندس برمجيات ومطوّر مواقع Full Stack مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مهندس Full Stack في Digital Codes For Trading منذ يونيو 2026، ويعمل بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
+أسامة شرف (Osama Sharaf) مهندس برمجيات ومطوّر مواقع Full Stack مقيم في الرياض، المملكة العربية السعودية. يصمّم ويبني مواقع الشركات والمتاجر الإلكترونية وتطبيقات الويب، من التصميم والواجهة حتى الباك إند والنشر، باستخدام React وNext.js وLaravel وNestJS وPHP وTypeScript وNode.js وC# و.NET وSupabase وFirebase. يعمل مع العملاء على المشاريع بشكل مستقل منذ 2024. حاصل على بكالوريوس تقنية المعلومات من جامعة القلمون.
 
 - الاسم: أسامة شرف (ويُكتب أيضاً: اسامه شرف، اسامة شرف، أسامه شرف، المهندس أسامة شرف، م. أسامة شرف، أسامة عبد الحليم شرف)
 - المسمى: مطوّر Full Stack · مطوّر مواقع · مطوّر واجهات أمامية

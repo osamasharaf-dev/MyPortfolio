@@ -37,7 +37,7 @@ export default function Experience({ explore = true }: { explore?: boolean }) {
                 <h3 className="d">
                   <NoBreak text={e.role} />
                 </h3>
-                <div className="tl-org">{e.org}</div>
+                <div className="tl-org" data-nosnippet>{e.org}</div>
                 <div className="m" style={{ opacity: 0.7, marginTop: 4 }}>
                   {e.place}
                 </div>

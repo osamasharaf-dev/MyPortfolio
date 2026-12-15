@@ -7,6 +7,7 @@ export type Project = {
   year: string;
   role: string;
   live: string;
+  access?: string;
   tagline: string;
   summary: string;
   overview: string;
@@ -17,7 +18,7 @@ export type Project = {
   images: ProjectImage[];
 };
 
-export const CATEGORIES = ["All", "E-commerce", "Brands", "Companies", "Portfolios"] as const;
+export const CATEGORIES = ["All", "E-commerce", "Brands", "Companies", "Web Apps", "Portfolios"] as const;
 
 export const PROJECTS: Project[] = [
   {
@@ -801,6 +802,98 @@ export const PROJECTS: Project[] = [
     ]
   },
   {
+    "slug": "madar",
+    "name": "Madar Holding HR System",
+    "short": "Madar Holding",
+    "cat": "Web Apps",
+    "year": "2026",
+    "role": "Full-Stack Engineer",
+    "live": "",
+    "access": "Internal system on a local server",
+    "tagline": "An employee management system with leave balances and a dashboard for every manager.",
+    "summary": "An internal HR system for Madar Holding (a demo company name): employee records, a leave balance for every employee, a dashboard for each department manager and one for the general manager. Built with React and Laravel, running on a local company server.",
+    "overview": "Every employee has a profile and a leave balance in one central system. Each department manager gets a dashboard for their own team, and the general manager sees the whole company in one place. It is an internal tool, so it runs on a local server inside the company network instead of the public web.",
+    "features": [
+      "Employee records and profiles in one place",
+      "A leave balance tracked for every employee",
+      "A dashboard for each department manager",
+      "A general manager dashboard across all departments",
+      "React front end with a Laravel back end",
+      "Runs on an internal local server"
+    ],
+    "metrics": [],
+    "stack": [
+      "React",
+      "Laravel",
+      "PHP",
+      "JavaScript",
+      "REST API"
+    ],
+    "cover": "/images/projects/madar/cover.webp",
+    "images": [
+      {
+        "src": "/images/projects/madar/01.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      }
+    ]
+  },
+  {
+    "slug": "risale",
+    "name": "Risale Real Estate Platform",
+    "short": "Risale",
+    "cat": "Web Apps",
+    "year": "2026",
+    "role": "Full-Stack Engineer",
+    "live": "",
+    "access": "Demo platform, not public yet",
+    "tagline": "A Saudi real estate platform for sale, rent, daily stays, development projects and auctions.",
+    "summary": "Risale (ريسيل) is a Saudi real estate platform that brings buying, renting, daily stays, off-plan development projects and live auctions into one place, in Arabic and English.",
+    "overview": "Seekers search and filter by purpose, type, city, district, price, rooms and area, book stays, request viewings or rentals and bid in live auctions. Owners, licensed brokers and developers manage their listings, units, calendars and bookings, while the Risale team reviews content, verifies accounts and runs auctions from an admin panel. Seven roles, with every permission enforced in the database itself.",
+    "features": [
+      "Seven roles, from visitor and seeker to broker, developer and general manager",
+      "Search and map with forgiving Arabic search and precise filters",
+      "Daily-stay booking with seasonal and weekend pricing, instant or owner-approved",
+      "Viewing appointments and long-term rental requests",
+      "Live auctions on server time, with auto-extension and verified bidders",
+      "Development projects with units marked available, reserved or sold",
+      "Passwordless email login, two-factor sign-in for the team and a full audit log",
+      "Notifications in the app, in My activity and by email"
+    ],
+    "metrics": [
+      {
+        "value": "7",
+        "label": "User roles"
+      },
+      {
+        "value": "82",
+        "label": "Documented API operations"
+      },
+      {
+        "value": "351",
+        "label": "Database checks passing"
+      }
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "REST API",
+      "OpenAPI"
+    ],
+    "cover": "/images/projects/risale/cover.webp",
+    "images": [
+      {
+        "src": "/images/projects/risale/01.webp",
+        "width": 1440,
+        "height": 900,
+        "mobile": false
+      }
+    ]
+  },
+  {
     "slug": "reem-sharaf",
     "name": "Reem Sharaf Portfolio",
     "short": "Reem Sharaf",
@@ -894,6 +987,6 @@ export const PROJECTS: Project[] = [
   }
 ];
 
-export const FAN_ORDER = ["ghurza", "gd-studio", "milestone", "oze", "azm", "noue", "milestone-showroom", "digital-codes", "reem-sharaf"];
+export const FAN_ORDER = ["ghurza", "gd-studio", "milestone", "oze", "azm", "madar", "risale", "noue", "milestone-showroom", "digital-codes", "reem-sharaf"];
 
 export const getProject = (slug: string) => PROJECTS.find((p) => p.slug === slug);
