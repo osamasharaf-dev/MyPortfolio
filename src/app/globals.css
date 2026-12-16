@@ -6602,3 +6602,48 @@ body:has(.bc-page) .skip {
 @keyframes pgTube {
   to { opacity: 1; }
 }
+
+/* Phones: a wider middle gutter for the wave; all projects scroll in the home scene */
+@media (max-width: 759px) {
+  .pg {
+    column-gap: 30px;
+  }
+}
+
+.pg-scene .pg-item:nth-child(n + 4 of .pg-item) {
+  display: block;
+}
+
+.pg-scene .pg-line {
+  display: block;
+}
+
+@media (max-width: 759px) {
+  .pg-scene .pg-line {
+    display: none;
+  }
+}
+
+/* Fewer, softer code symbols inside the wave */
+.pg-wave .pg-code {
+  white-space: pre;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+}
+
+@keyframes pgFade {
+  to { opacity: 0.7; }
+}
+
+/* Projects scene scrolls: fade content softly under the fixed header */
+.scene:has(.pg) {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 64px, #000 118px);
+  mask-image: linear-gradient(to bottom, transparent 0, transparent 64px, #000 118px);
+}
+
+@media (min-width: 760px) {
+  .scene:has(.pg) {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 78px, #000 136px);
+    mask-image: linear-gradient(to bottom, transparent 0, transparent 78px, #000 136px);
+  }
+}

@@ -10,7 +10,7 @@ export type ShowcaseItem = { slug: string; name: string; cat: string; cover: str
 const pad = (n: number) => String(n).padStart(2, "0");
 
 // One repeat of the symbols that flow inside the wave; CODE_W is its width in px (10px mono, 0.6em a glyph)
-const CODE = "</>  { }  =>  ( )  [ ]  ;  #  &&  ";
+const CODE = "</>" + " ".repeat(16) + "{ }" + " ".repeat(16) + "=>" + " ".repeat(16);
 const CODE_W = CODE.length * 6;
 
 /*
@@ -44,7 +44,7 @@ export default function ProjectShowcase({ items, categories, initial, mobLimit, 
   const waveSvg = useRef<SVGSVGElement>(null);
   const waveId = useId().replace(/:/g, "");
   const [wave, setWave] = useState<{ d: string; w: number; h: number } | null>(null);
-  const shown = mobLimit ? visible.slice(0, mobLimit) : visible;
+  const shown = mobLimit ? visible.slice(0, mobLimit) : visible; // mobLimit kept for callers that want a short list
   useEffect(() => {
     const ul = grid.current;
     if (!ul) return;
@@ -58,6 +58,24 @@ export default function ProjectShowcase({ items, categories, initial, mobLimit, 
           return { l: r.left - box.left, r: r.right - box.left, t: r.top - box.top, b: r.bottom - box.top };
         });
       if (rects.length < 2) return setWave(null);
+      const lefts = Array.from(new Set(rects.map((r) => Math.round(r.l)))).sort((a, b) => a - b);
+      if (lefts.length === 2) {
+        // Phones: one soft wave running down the gutter between the two columns
+        const a = rects.find((r) => Math.round(r.l) === lefts[0])!;
+        const b = rects.find((r) => Math.round(r.l) === lefts[1])!;
+        const cx = (a.r + b.l) / 2;
+        const top = Math.min(...rects.map((r) => r.t)) + 10;
+        const bot = Math.max(...rects.map((r) => r.b)) - 10;
+        const step = 110;
+        const amp = Math.max(2, Math.min(6, (b.l - a.r) / 2 - 11));
+        let gd = `M${cx.toFixed(1)} ${top.toFixed(1)}`;
+        for (let y = top, i = 0; y < bot; y += step, i++) {
+          const y1 = Math.min(bot, y + step);
+          const sx = cx + (i % 2 ? -amp : amp);
+          gd += ` C${sx.toFixed(1)} ${(y + (y1 - y) * 0.35).toFixed(1)} ${sx.toFixed(1)} ${(y + (y1 - y) * 0.65).toFixed(1)} ${cx.toFixed(1)} ${y1.toFixed(1)}`;
+        }
+        return setWave({ d: gd, w: box.width, h: box.height });
+      }
       // Each link leaves one card from the side facing the next card and arrives on the facing side,
       // so the wave runs through the gaps between cards instead of hiding behind them.
       let d = "";
@@ -121,10 +139,10 @@ export default function ProjectShowcase({ items, categories, initial, mobLimit, 
           <svg ref={waveSvg} key={wave.d.length + filter} className="pg-wave" width={wave.w} height={wave.h} viewBox={`0 0 ${wave.w} ${wave.h}`} aria-hidden="true">
             <path className="pg-rail" d={wave.d} pathLength={1} />
             <path id={waveId} className="pg-tube" d={wave.d} />
-            <text className="pg-code">
+            <text className="pg-code" xmlSpace="preserve">
               <textPath href={`#${waveId}`} startOffset="0">
-                {CODE.repeat(40)}
-                <animate attributeName="startOffset" from={-CODE_W} to="0" dur="5s" repeatCount="indefinite" />
+                {CODE.repeat(16)}
+                <animate attributeName="startOffset" from={-CODE_W} to="0" dur="7s" repeatCount="indefinite" />
               </textPath>
             </text>
           </svg>

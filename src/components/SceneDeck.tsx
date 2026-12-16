@@ -107,6 +107,8 @@ export default function SceneDeck({ scenes, children }: { scenes: Scene[]; child
     curRef.current = to;
     setCur(to);
     const forward = to > from;
+    // Coming back up from the next section: continue from the end of this one
+    inc.scrollTop = forward ? 0 : inc.scrollHeight;
     const done = () => {
       out.classList.remove("live");
       gsap.set(out, { visibility: "hidden", clearProps: "transform,clipPath,opacity,borderRadius,scale,xPercent,yPercent,zIndex" });
@@ -172,6 +174,11 @@ export default function SceneDeck({ scenes, children }: { scenes: Scene[]; child
       const inner = sec?.querySelector<HTMLElement>(":scope > .wrap");
       if (!sec || !inner || sec.classList.contains("hero")) return;
       inner.style.zoom = "";
+      // The projects scene scrolls through every project instead of shrinking them
+      if (sec.querySelector(".pg")) {
+        sc.dataset.fit = "1";
+        return;
+      }
       const have = sc.clientHeight;
       let z = 1;
       for (let k = 0; k < 5 && sc.scrollHeight > have + 1 && z > 0.6; k++) {
