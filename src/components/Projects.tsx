@@ -29,11 +29,11 @@ export default function Projects({ explore = true, scene = false, head = true }:
                 All projects <Arrow />
               </Link>
             ) : (
-              <p className="head-side">Hover a name to preview it, open it for the full case study.</p>
+              <p className="head-side">Open any project for every screen, the fonts and colours behind it, and what I built.</p>
             )}
           </div>
         ) : null}
-        <ProjectShowcase items={items} categories={CATEGORIES} initial="milestone" />
+        <ProjectShowcase items={items} categories={CATEGORIES} initial="milestone" mobLimit={scene ? 4 : undefined} scene={scene} />
         {explore && !scene ? (
           <div className="explore">
             <span className="m" style={{ opacity: 0.75 }}>

@@ -62,6 +62,7 @@ export default function Hero() {
             Download CV <Down />
           </a>
         </div>
+        <p className="hero-avail m">Available for new projects · Riyadh</p>
       </div>
 
       <div className="band" aria-hidden="true">

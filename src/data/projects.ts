@@ -823,11 +823,23 @@ export const PROJECTS: Project[] = [
     ],
     "metrics": [],
     "stack": ["Laravel", "PHP", "React", "MySQL", "REST API"],
-    "cover": "/images/projects/madar/cover.webp",
+    "cover": "/images/projects/madar/madar-cover.webp",
     "images": [
       {
-        "src": "/images/projects/madar/01.webp",
-        "width": 1440,
+        "src": "/images/projects/madar/madar-01.webp",
+        "width": 1600,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/madar/madar-02.webp",
+        "width": 1600,
+        "height": 900,
+        "mobile": false
+      },
+      {
+        "src": "/images/projects/madar/madar-03.webp",
+        "width": 1600,
         "height": 900,
         "mobile": false
       }
@@ -879,70 +891,70 @@ export const PROJECTS: Project[] = [
       "REST API",
       "OpenAPI"
     ],
-    "cover": "/images/projects/risale/cover.webp",
+    "cover": "/images/projects/risale/risale-cover.webp",
     "images": [
       {
-        "src": "/images/projects/risale/01.webp",
+        "src": "/images/projects/risale/risale-01.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/02.webp",
+        "src": "/images/projects/risale/risale-02.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/03.webp",
+        "src": "/images/projects/risale/risale-03.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/04.webp",
+        "src": "/images/projects/risale/risale-04.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/05.webp",
+        "src": "/images/projects/risale/risale-05.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/06.webp",
+        "src": "/images/projects/risale/risale-06.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/07.webp",
+        "src": "/images/projects/risale/risale-07.webp",
         "width": 1440,
         "height": 900,
         "mobile": false
       },
       {
-        "src": "/images/projects/risale/08.webp",
+        "src": "/images/projects/risale/risale-08.webp",
         "width": 390,
         "height": 844,
         "mobile": true
       },
       {
-        "src": "/images/projects/risale/09.webp",
+        "src": "/images/projects/risale/risale-09.webp",
         "width": 390,
         "height": 844,
         "mobile": true
       },
       {
-        "src": "/images/projects/risale/10.webp",
+        "src": "/images/projects/risale/risale-10.webp",
         "width": 390,
         "height": 844,
         "mobile": true
       },
       {
-        "src": "/images/projects/risale/11.webp",
+        "src": "/images/projects/risale/risale-11.webp",
         "width": 390,
         "height": 844,
         "mobile": true
